@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="Anis Amziane — postdoctoral researcher in computer vision and machine learning at the Luxembourg Institute of Science and Technology (LIST). Research on multispectral imaging, supervised learning, and inverse problems.">
+	<meta name="author" content="Anis Amziane">
+
+	<title>Anis Amziane — Computer Vision Researcher</title>
+
+	<link href="css/bootstrap.min.css" rel="stylesheet">
+	<link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+	<!-- ===== Top navigation ===== -->
+	<nav class="site-nav">
+		<div class="container">
+			<span class="site-nav__brand">Anis Amziane</span>
+			<ul class="site-nav__links">
+				<li><a href="#about">About</a></li>
+				<li><a href="#publications">Publications</a></li>
+				<li><a href="#education">Education</a></li>
+				<li><a href="#teaching">Teaching</a></li>
+			</ul>
+		</div>
+	</nav>
+
+	<!-- ===== Header / profile ===== -->
+	<header class="header" id="about">
+		<div class="container">
+			<div class="row">
+				<div class="col-sm-4 text-center">
+					<img class="profile-photo" src="files/AnisAmziane_picture.png"
+					     alt="Portrait of Anis Amziane">
+				</div>
+				<div class="col-sm-8">
+					<h1>Anis Amziane</h1>
+					<p class="subtitle">Researcher in Machine Learning &amp; Remote Sensing with Optical &amp; SAR Imaging</p>
+					<p>
+						I received my Ph.D. degree in Computer Vision from the University of Lille, France,
+						in October 2022. In 2018, I received the M.S. degree in Signal and Image Processing
+						from the University of Burgundy (Dijon), France. Previously, I obtained an M.S. degree
+						in Networks and Telecommunications from the University of Mouloud Mammeri, Tizi-Ouzou
+						(UMMTO), Algeria. I am currently working at the Luxembourg Institute of Science and
+						Technology (LIST) as a researcher in machine learning and remote sensing with optical and SAR imaging.
+					</p>
+
+					<p class="interests-title"><strong>Research interests</strong></p>
+					<ul class="interests">
+						<li><strong>Remote sensing:</strong> unsupervised / deep generative learning for satellite image super-resolution</li>
+						<li><strong>Multispectral imaging:</strong> acquisition / analysis, post-processing, band selection / dimension reduction</li>
+						<li><strong>Supervised learning:</strong> illuminant-robust feature extraction, image classification / segmentation</li>
+						<li><strong>Inverse problems:</strong> reflectance estimation, spectral reconstruction, demosaicing</li>
+					</ul>
+
+					<p class="profile-links">
+						<a class="btn-link" href="https://pepite-depot.univ-lille.fr/LIBRE/EDMADIS/2022/2022ULILB020.pdf" target="_blank" rel="noopener">Thesis</a>
+						<a class="btn-link" href="https://github.com/AnisAmziane" target="_blank" rel="noopener">GitHub</a>
+					</p>
+				</div>
+			</div>
+		</div>
+	</header>
+
+	<!-- ===== Publications ===== -->
+	<section class="container section" id="publications">
+		<h2 class="section-title">Publications</h2>
+
+		<article class="pub row">
+			<div class="col-sm-3">
+				<img class="pub-thumb" src="files/illumrobust_wacv2025.png" alt="Architecture for learning illumination-robust features from raw MSFA images">
+			</div>
+			<div class="col-sm-9">
+				<h3 class="pub-title">Learning Deep Illumination-Robust Features from Multispectral Filter Array Images</h3>
+				<p class="pub-authors">Anis Amziane</p>
+				<p class="pub-venue">Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2025, pp. 8877–8886 ·
+					<a href="https://openaccess.thecvf.com/content/WACV2025/papers/Amziane_Learning_Deep_Illumination-Robust_Features_from_Multispectral_Filter_Array_Images_WACV_2025_paper.pdf" target="_blank" rel="noopener">pdf</a> ·
+					<a href="https://github.com/AnisAmziane/RawTexture" target="_blank" rel="noopener">code</a>
+				</p>
+			</div>
+		</article>
+
+		<article class="pub row">
+			<div class="col-sm-3">
+				<img class="pub-thumb" src="files/satsr_diffusion.png" alt="Diffusion-driven multisensor optical image translation and super-resolution pipeline">
+			</div>
+			<div class="col-sm-9">
+				<h3 class="pub-title">Multisensor Diffusion-Driven Optical Image Translation for Large-Scale Applications</h3>
+				<p class="pub-authors">João Gabriel Vinholi, Marco Chini, Anis Amziane, Renato Machado, Danilo Silva, and Patrick Matgen</p>
+				<p class="pub-venue">IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (JSTARS), vol. 18, 2024, pp. 1515–1536 ·
+					<a href="https://doi.org/10.1109/JSTARS.2024.3506032" target="_blank" rel="noopener">doi:10.1109/JSTARS.2024.3506032</a>
+				</p>
+			</div>
+		</article>
+
+		<article class="pub row">
+			<div class="col-sm-3">
+				<img class="pub-thumb" src="files/msfanet_img-1.png" alt="MSFA-Net architecture figure">
+			</div>
+			<div class="col-sm-9">
+				<h3 class="pub-title">MSFA-Net: A convolutional neural network based on multispectral filter arrays for texture feature extraction</h3>
+				<p class="pub-authors">Anis Amziane, Olivier Losson, Benjamin Mathon, and Ludovic Macaire</p>
+				<p class="pub-venue">Pattern Recognition Letters, 2023 ·
+					<a href="https://doi.org/10.1016/j.patrec.2023.03.004" target="_blank" rel="noopener">doi:10.1016/j.patrec.2023.03.004</a>
+				</p>
+			</div>
+		</article>
+
+		<article class="pub row">
+			<div class="col-sm-3">
+				<img class="pub-thumb" src="files/reconstruction_sensors.png" alt="Reflectance reconstruction results figure">
+			</div>
+			<div class="col-sm-9">
+				<h3 class="pub-title">Reflectance estimation from multispectral linescan acquisitions under varying illumination — Application to outdoor weed identification</h3>
+				<p class="pub-authors">Anis Amziane, Olivier Losson, Benjamin Mathon, Aurélien Dumenil, and Ludovic Macaire</p>
+				<p class="pub-venue">Sensors, 2021 ·
+					<a href="https://doi.org/10.3390/s21113601" target="_blank" rel="noopener">doi:10.3390/s21113601</a>
+				</p>
+			</div>
+		</article>
+
+		<article class="pub row">
+			<div class="col-sm-3">
+				<img class="pub-thumb" src="files/weed_detection.png" alt="Weed detection results figure">
+			</div>
+			<div class="col-sm-9">
+				<h3 class="pub-title">Weed detection by analysis of multispectral images acquired under uncontrolled illumination conditions</h3>
+				<p class="pub-authors">Anis Amziane, Olivier Losson, Benjamin Mathon, Ludovic Macaire, and Aurélien Dumenil</p>
+				<p class="pub-venue">International Conference on Quality Control by Artificial Vision (QCAV), 2021 ·
+					<a href="https://doi.org/10.1117/12.2586823" target="_blank" rel="noopener">doi:10.1117/12.2586823</a>
+				</p>
+			</div>
+		</article>
+
+		<article class="pub row">
+			<div class="col-sm-3">
+				<img class="pub-thumb" src="files/reconstruction_ipta.png" alt="Frame-based reflectance estimation figure">
+			</div>
+			<div class="col-sm-9">
+				<h3 class="pub-title">Frame-based reflectance estimation from multispectral images for weed identification in varying illumination conditions</h3>
+				<p class="pub-authors">Anis Amziane, Olivier Losson, Benjamin Mathon, Aurélien Dumenil, and Ludovic Macaire</p>
+				<p class="pub-venue">International Conference on Image Processing Theory, Tools and Applications (IPTA), 2020 ·
+					<a href="https://doi.org/10.1109/IPTA50016.2020.9286692" target="_blank" rel="noopener">doi:10.1109/IPTA50016.2020.9286692</a>
+				</p>
+			</div>
+		</article>
+	</section>
+
+	<!-- ===== Education ===== -->
+	<section class="container section" id="education">
+		<h2 class="section-title">Education</h2>
+
+		<div class="timeline-row row">
+			<div class="col-sm-3 timeline-when">04/2023 – current</div>
+			<div class="col-sm-9 timeline-what">
+				<strong>Postdoctoral researcher</strong> in computer vision / machine learning,
+				Luxembourg Institute of Science and Technology (LIST), ERIN department, REMOTE team.
+			</div>
+		</div>
+
+		<div class="timeline-row row">
+			<div class="col-sm-3 timeline-when">10/2018 – 10/2022</div>
+			<div class="col-sm-9 timeline-what">
+				<strong>Ph.D. in Computer Vision</strong>, University of Lille,
+				<a href="https://www.cristal.univ-lille.fr/" target="_blank" rel="noopener">CRIStAL lab (UMR 9189)</a>,
+				<a href="https://color.univ-lille.fr/" target="_blank" rel="noopener">Color Imaging team</a>.
+			</div>
+		</div>
+
+		<div class="timeline-row row">
+			<div class="col-sm-3 timeline-when">2016 – 2018</div>
+			<div class="col-sm-9 timeline-what">
+				<strong>M.S. in Signal and Image Processing</strong>, University of Burgundy (Dijon), France.
+			</div>
+		</div>
+
+		<div class="timeline-row row">
+			<div class="col-sm-3 timeline-when">2014 – 2016</div>
+			<div class="col-sm-9 timeline-what">
+				<strong>M.S. in Networks and Telecommunications</strong>, University of Mouloud Mammeri, Tizi-Ouzou (UMMTO), Algeria.
+			</div>
+		</div>
+
+		<div class="timeline-row row">
+			<div class="col-sm-3 timeline-when">2011 – 2014</div>
+			<div class="col-sm-9 timeline-what">
+				<strong>B.S. in System Electronics</strong>, University of Mouloud Mammeri, Tizi-Ouzou (UMMTO), Algeria.
+			</div>
+		</div>
+	</section>
+
+	<!-- ===== Teaching ===== -->
+	<section class="container section" id="teaching">
+		<h2 class="section-title">Teaching</h2>
+
+		<div class="timeline-row row">
+			<div class="col-sm-3 timeline-when">2021 – 2022</div>
+			<div class="col-sm-9 timeline-what">
+				Research and Teaching Assistant, Faculty of Science &amp; Technology, University of Lille.
+			</div>
+		</div>
+
+		<div class="timeline-row row">
+			<div class="col-sm-3 timeline-when">2019 – 2021</div>
+			<div class="col-sm-9 timeline-what">
+				Doctoral Assistant, Faculty of Science &amp; Technology, University of Lille.
+			</div>
+		</div>
+	</section>
+
+	<!-- ===== Footer ===== -->
+	<footer class="site-footer">
+		<div class="container">
+			<p>
+				<a href="https://github.com/AnisAmziane" target="_blank" rel="noopener">GitHub</a> ·
+				<a href="https://pepite-depot.univ-lille.fr/LIBRE/EDMADIS/2022/2022ULILB020.pdf" target="_blank" rel="noopener">Thesis</a>
+			</p>
+			<p class="site-footer__fine">© <span id="year"></span> Anis Amziane</p>
+		</div>
+	</footer>
+
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+	<script src="js/bootstrap.min.js"></script>
+	<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
